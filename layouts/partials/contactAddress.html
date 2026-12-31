@@ -19,7 +19,7 @@
           <p>
             {{ $address.openingDesc }}
           </p>
-          <p>{{ $address.openingHours }}</p>
+          {{ with $address.openingHours }}<p>{{ . }}</p>{{ end }}
         </div>
       </div>
     </div>
